@@ -1,0 +1,8 @@
+Model: SimpleLinearRegression fallback (install requirements for scikit-learn)
+Training rows: 1087
+Testing rows: 272
+MAE: 0.462
+RMSE: 0.608
+R-squared: 0.357
+Saved model: model.pkl
+Saved test predictions: predictions.csv

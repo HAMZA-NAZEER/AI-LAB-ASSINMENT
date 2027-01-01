@@ -1,0 +1,20 @@
+Student query: Where can I get help with registration?
+Detected service: Registration Desk
+BFS route: Helpdesk -> Admin Office -> Registration Desk
+Guidance: Ask the Registration Desk about course registration and enrollment.
+------------------------------------------------------------------------
+Student query: I need to reset my Wi-Fi password.
+Detected service: IT Support
+BFS route: Helpdesk -> Student Center -> IT Support
+Guidance: Ask IT Support for help with Wi-Fi, passwords, or computers.
+------------------------------------------------------------------------
+Student query: How do I pay my tuition fees?
+Detected service: Finance Office
+BFS route: Helpdesk -> Admin Office -> Finance Office
+Guidance: Ask the Finance Office about fees, payments, or scholarships.
+------------------------------------------------------------------------
+Student query: I want to join the football club.
+Detected service: Unknown
+Route: Not available
+Guidance: I could not match that topic. Please ask the campus Helpdesk staff directly; this simple assistant may not know every service.
+------------------------------------------------------------------------
